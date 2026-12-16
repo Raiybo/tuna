@@ -18,6 +18,19 @@
    "why": "SST break 0.08C, chl 0.11, current 0.4 km/h"
   },
   {
+   "lat": 34.125,
+   "lon": 35.525,
+   "score": 0.671,
+   "sst_c": 20.9,
+   "depth_m": 1344,
+   "sst_break_c": 0.05,
+   "chl": 0.24,
+   "current_kmh": 0.3,
+   "dist_nm": 11.8,
+   "heading": "NNW",
+   "why": "SST break 0.05C, chl 0.24, current 0.3 km/h"
+  },
+  {
    "lat": 34.075,
    "lon": 35.475,
    "score": 0.668,
@@ -38,10 +51,10 @@
    "depth_m": 155,
    "sst_break_c": 0.03,
    "chl": 0.16,
-   "current_kmh": 0.4,
+   "current_kmh": 0.3,
    "dist_nm": 10.5,
    "heading": "SW",
-   "why": "SST break 0.03C, chl 0.16, current 0.4 km/h"
+   "why": "SST break 0.03C, chl 0.16, current 0.3 km/h"
   },
   {
    "lat": 33.925,
@@ -68,19 +81,6 @@
    "dist_nm": 9.8,
    "heading": "WNW",
    "why": "SST break 0.06C, chl 0.11, current 0.4 km/h"
-  },
-  {
-   "lat": 33.875,
-   "lon": 35.425,
-   "score": 0.634,
-   "sst_c": 21.1,
-   "depth_m": 239,
-   "sst_break_c": 0.02,
-   "chl": 0.11,
-   "current_kmh": 0.4,
-   "dist_nm": 9.0,
-   "heading": "WSW",
-   "why": "SST break 0.02C, chl 0.11, current 0.4 km/h"
   }
  ]
 }
