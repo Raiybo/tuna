@@ -12,10 +12,10 @@
    "depth_m": 1262,
    "sst_break_c": 0.08,
    "chl": 0.29,
-   "current_kmh": 0.4,
+   "current_kmh": 0.3,
    "dist_nm": 9.0,
    "heading": "NNW",
-   "why": "SST break 0.08C, chl 0.29, current 0.4 km/h"
+   "why": "SST break 0.08C, chl 0.29, current 0.3 km/h"
   },
   {
    "lat": 34.075,
@@ -25,10 +25,10 @@
    "depth_m": 1519,
    "sst_break_c": 0.11,
    "chl": 0.15,
-   "current_kmh": 0.9,
+   "current_kmh": 0.8,
    "dist_nm": 10.2,
    "heading": "NW",
-   "why": "SST break 0.11C, chl 0.15, current 0.9 km/h"
+   "why": "SST break 0.11C, chl 0.15, current 0.8 km/h"
   },
   {
    "lat": 34.025,
@@ -38,10 +38,10 @@
    "depth_m": 1412,
    "sst_break_c": 0.1,
    "chl": 0.13,
-   "current_kmh": 0.9,
+   "current_kmh": 0.8,
    "dist_nm": 7.9,
    "heading": "NW",
-   "why": "SST break 0.10C, chl 0.13, current 0.9 km/h"
+   "why": "SST break 0.10C, chl 0.13, current 0.8 km/h"
   },
   {
    "lat": 34.025,
@@ -51,10 +51,10 @@
    "depth_m": 1508,
    "sst_break_c": 0.11,
    "chl": 0.11,
-   "current_kmh": 0.9,
+   "current_kmh": 0.8,
    "dist_nm": 9.8,
    "heading": "WNW",
-   "why": "SST break 0.11C, chl 0.11, current 0.9 km/h"
+   "why": "SST break 0.11C, chl 0.11, current 0.8 km/h"
   },
   {
    "lat": 34.075,
@@ -64,10 +64,10 @@
    "depth_m": 1625,
    "sst_break_c": 0.11,
    "chl": 0.11,
-   "current_kmh": 0.9,
+   "current_kmh": 0.8,
    "dist_nm": 11.7,
    "heading": "NW",
-   "why": "SST break 0.11C, chl 0.11, current 0.9 km/h"
+   "why": "SST break 0.11C, chl 0.11, current 0.8 km/h"
   },
   {
    "lat": 34.025,
@@ -77,10 +77,10 @@
    "depth_m": 1221,
    "sst_break_c": 0.07,
    "chl": 0.32,
-   "current_kmh": 0.4,
+   "current_kmh": 0.3,
    "dist_nm": 6.3,
    "heading": "NNW",
-   "why": "SST break 0.07C, chl 0.32, current 0.4 km/h"
+   "why": "SST break 0.07C, chl 0.32, current 0.3 km/h"
   }
  ]
 }
